@@ -1,0 +1,94 @@
+.whiteboard-view {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background: #e8ecf1;
+  position: relative;
+}
+
+.text-input-overlay {
+  position: fixed;
+  z-index: 20;
+  pointer-events: auto;
+}
+
+.text-input-field {
+  padding: 4px 8px;
+  border: 2px solid #3498DB;
+  border-radius: 4px;
+  background: white;
+  font-size: 18px;
+  outline: none;
+  min-width: 120px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.text-input-field::placeholder {
+  color: #ccc;
+}
+
+@media (max-width: 768px) {
+  .whiteboard-view {
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .whiteboard-view > .toolbar {
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 8px;
+  }
+
+  .toolbar .tool-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .toolbar .toolbar-divider {
+    width: 1px;
+    height: 24px;
+  }
+
+  .toolbar .preset-colors {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .toolbar .line-width-slider {
+    writing-mode: horizontal-tb;
+    direction: ltr;
+    width: 60px;
+  }
+
+  .whiteboard-view > .user-list {
+    width: 100%;
+    max-height: 80px;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    overflow-x: auto;
+  }
+
+  .user-list .user-list-header {
+    display: none;
+  }
+
+  .user-list .user-list-section {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .user-list .user-list-label {
+    display: none;
+  }
+
+  .user-list .btn-leave {
+    margin-top: 0;
+    white-space: nowrap;
+  }
+}

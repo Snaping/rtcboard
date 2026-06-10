@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(mkdir -p server)",
+      "Bash(mkdir -p src/components src/hooks src/types src/utils src/styles)",
+      "Bash(npx tsc:*)",
+      "Bash(npx vite:*)",
+      "Bash(netstat -ano)"
+    ]
+  }
+}

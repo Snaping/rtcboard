@@ -1,0 +1,35 @@
+.canvas-container {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.whiteboard-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.image-selection-box {
+  position: absolute;
+  border: 2px dashed #4ECDC4;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.resize-handle {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  width: 12px;
+  height: 12px;
+  background: #4ECDC4;
+  border: 2px solid white;
+  border-radius: 2px;
+  pointer-events: auto;
+  cursor: nwse-resize;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
