@@ -1,0 +1,13 @@
+{
+  "name": "rtcboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node server/index.js",
+    "dev:client": "cd client && npx vite --host"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

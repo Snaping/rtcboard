@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //F //PID 12684)",
+      "Bash(taskkill //F //PID 24184)",
+      "Bash(curl -s http://localhost:5174/)"
+    ]
+  }
+}
